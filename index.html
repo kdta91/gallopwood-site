@@ -3,10 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gallopwood: Horse Adventure</title>
-<meta name="description" content="A cosy, fully offline horse adventure for kids. Ride, fly and explore. No ads, no chat, no data collected.">
+<title>Gallopwood: Offline Horse Game for Kids | iPhone &amp; iPad</title>
+<meta name="description" content="A cozy open-world horse game for kids that plays 100% offline. Ride, fly, meet dinosaurs and explore. No ads, no chat, no data collected. On iPhone and iPad.">
+<link rel="canonical" href="https://kdta91.github.io/gallopwood-site/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gallopwood: Offline Horse Game for Kids">
+<meta property="og:description" content="Ride, fly and explore a cozy open world. Plays 100% offline, with no ads and no chat.">
+<meta property="og:url" content="https://kdta91.github.io/gallopwood-site/">
+<meta property="og:image" content="https://kdta91.github.io/gallopwood-site/assets/trailer.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6837073905">
 <link rel="icon" href="assets/favicon.png">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=2">
 </head>
 <body>
 <div class="wrap">
@@ -16,36 +24,73 @@
     <nav><a href="support/">Support</a><a href="privacy/">Privacy</a></nav>
   </header>
 
+  <main>
   <section class="card hero">
-    <img class="icon" src="assets/icon.png" alt="Gallopwood app icon: a winged horse with a rainbow mane">
+    <img class="icon" src="assets/icon.png" width="140" height="140" alt="Gallopwood app icon: a winged horse with a rainbow mane">
     <h1>Gallopwood</h1>
-    <p class="tag">Ride, fly and explore a cosy horse world made for kids.</p>
+    <p class="tag">Ride, fly and explore a cozy open world made for kids.</p>
+    <a class="cta" href="https://apps.apple.com/app/gallopwood-horse-adventure/id6837073905">Get it on the App Store</a>
+    <p class="fine">For iPhone and iPad, iOS 15 or later. Pay once, no in-app purchases.</p>
     <div class="badges">
       <span class="badge">Plays 100% offline</span>
       <span class="badge">No ads</span>
       <span class="badge">No chat or strangers</span>
-      <span class="badge">No in-app purchases</span>
       <span class="badge">Collects no data</span>
     </div>
-    <p class="soon">Coming soon to the App Store and Google Play.</p>
+  </section>
+
+  <section class="card" aria-labelledby="trailer-h">
+    <h2 id="trailer-h">Watch the trailer</h2>
+    <a class="trailer" id="trailer" href="https://youtu.be/F-VeVj81CDw" aria-label="Play the Gallopwood trailer, 55 seconds">
+      <img src="assets/trailer.jpg" width="1280" height="720" alt="A rider flying a unicorn with rainbow wings over the island">
+      <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+    </a>
+    <p class="fine">Real gameplay, filmed on a tablet. The video loads from YouTube only when you press play.</p>
   </section>
 
   <section class="card">
-    <div class="shots">
-      <img src="assets/shot-fly.jpg" alt="Flying a winged horse through rings in the sky">
-      <img src="assets/shot-stable.jpg" alt="Styling a horse in the stable">
-      <img src="assets/shot-home.jpg" alt="A cosy home with a garden, pond and dock">
+    <h2>New: Dino Valley, Misty Falls and a treehouse</h2>
+    <p>Follow the giant footprints to friendly dinosaurs, find the secret behind the waterfall, and bounce up giant mushrooms to a treehouse in the forest.</p>
+    <div class="shots pair">
+      <img src="assets/shot-dino.jpg" width="1280" height="720" loading="lazy" alt="A rider standing with a green T. rex and an orange triceratops in Dino Valley">
+      <img src="assets/shot-falls.jpg" width="1280" height="720" loading="lazy" alt="The waterfall and pond at Misty Falls">
     </div>
   </section>
 
   <section class="card">
-    <h2 style="margin-top:0">What kids can do</h2>
-    <p>Make a rider, choose a horse and style its coat, mane and saddle. Earn magical wings and fly above the clouds. Build a cosy home, explore endless villages, swim, sail and play mini-games with friendly villagers, all without the internet.</p>
-    <h2>Why parents like it</h2>
-    <p>Gallopwood never connects to the internet. There are no ads, no accounts, no chat and no typing, and it asks for no permissions. Grown-up features like save backups sit behind a parental gate. Want to try first? Gallopwood Lite is free and lets your child carry their progress into the full game.</p>
+    <h2>What kids can do</h2>
+    <p>Make a rider, choose a horse and style its coat, mane and saddle. Earn magical wings and fly above the clouds. Build a cozy home, explore new villages, swim, drive and play mini-games with friendly villagers.</p>
+    <div class="shots">
+      <img src="assets/shot-fly.jpg" width="1280" height="720" loading="lazy" alt="Flying a winged horse through rings in the sky">
+      <img src="assets/shot-stable.jpg" width="1280" height="720" loading="lazy" alt="Styling a horse in the stable">
+      <img src="assets/shot-home.jpg" width="1280" height="720" loading="lazy" alt="A cozy home with a garden, pond and dock">
+    </div>
   </section>
+
+  <section class="card">
+    <h2>Why parents like it</h2>
+    <p>Gallopwood never connects to the internet, so it works on car trips and flights. There are no ads, no accounts, no chat and no typing, and it asks for no permissions. Grown-up features like save backups sit behind a parental gate.</p>
+    <p class="center"><a class="cta" href="https://apps.apple.com/app/gallopwood-horse-adventure/id6837073905">Get it on the App Store</a></p>
+  </section>
+  </main>
 
   <footer>&copy; 2026 Kristoff Ampong &middot; <a href="mailto:kampong.dev@gmail.com">kampong.dev@gmail.com</a></footer>
 </div>
+<script>
+// Swap the poster for the player on click; without JavaScript the link opens YouTube.
+document.getElementById("trailer").addEventListener("click", function (e) {
+  if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+  e.preventDefault();
+  var f = document.createElement("iframe");
+  f.className = "trailer";
+  f.src = "https://www.youtube-nocookie.com/embed/F-VeVj81CDw?autoplay=1&rel=0&playsinline=1";
+  f.title = "Gallopwood trailer";
+  f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+  f.allowFullscreen = true;
+  f.referrerPolicy = "strict-origin-when-cross-origin";
+  this.replaceWith(f);
+  f.focus();
+});
+</script>
 </body>
 </html>
